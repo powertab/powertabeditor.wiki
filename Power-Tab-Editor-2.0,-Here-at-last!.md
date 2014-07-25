@@ -23,6 +23,7 @@ New features implemented into the program so far include:
 * When importing v1.7 files, the bass score is merged into the guitar score (there is only a single score).
 
 #####To Do
+* Handle musical directions when merging in the bass score
 * Show/Hide various combinations of players/staves (e.g. show only the bass, or view only the rhythm guitars)
 * Volume Swells
 * Rhythm Slashes
