@@ -25,6 +25,7 @@ New features implemented into the program so far include:
 #####To Do
 * Handle musical directions when merging in the bass score
 * Show/Hide various combinations of players/staves (e.g. show only the bass, or view only the rhythm guitars)
+* Show/Hide the tab staff or the standard notation staff
 * Improve the UI (perhaps add some toolbars, etc)
 * Volume Swells
 * Rhythm Slashes
