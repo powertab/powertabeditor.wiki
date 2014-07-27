@@ -1,6 +1,12 @@
 ### Power Tab Editor 2.0
 
-**PTE2.0** is the long-overdue sequel to the famous [Power Tab Editor](http://www.power-tab.net/guitar.php), which, while useful, had a list of quirky bugs that remained uncorrected as the original author ceased development and the source code was never released. Born out of the irritation of dated software as well as a conspicuous lack of solid drum support, PTE2.0 begins anew. Written from scratch, it is cross-platform and compatible with PTE1.7 and Guitar Pro. And it's not just freeware, it's open-source. Never again will your tabbing platform be mired in the realm of proprietary purgatory! 
+**PTE2.0** is the long-overdue sequel to the famous [Power Tab Editor](http://www.power-tab.net/guitar.php), which, while useful, had a list of quirky bugs that remained uncorrected as the original author ceased development and the source code was never released. Born out of the irritation of dated software as well as a conspicuous lack of solid drum support, PTE2.0 begins anew. Written from scratch, it is cross-platform and compatible with PTE1.7 and Guitar Pro. And it's not just freeware, it's open-source. Never again will your tabbing platform be mired in the realm of proprietary purgatory!
+
+##### Getting Started
+
+* You can get the latest releases from our [downloads page](https://github.com/powertab/powertabeditor/releases).
+* You can report bugs or suggest features on our [issue tracker](https://github.com/powertab/powertabeditor/issues).
+* Developer? Check out the [README](https://github.com/powertab/powertabeditor/blob/master/README.md) for instructions on compiling the code.
 
 #####New Features
 
