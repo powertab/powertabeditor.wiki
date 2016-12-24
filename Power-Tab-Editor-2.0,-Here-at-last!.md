@@ -4,7 +4,7 @@
 
 ##### Getting Started
 
-* You can get the latest releases from our [downloads page](https://github.com/powertab/powertabeditor/releases).
+* You can get the latest releases from our [downloads page](https://github.com/powertab/powertabeditor/releases). For Ubuntu users, a [PPA](https://launchpad.net/~powertab-developers/+archive/ubuntu/powertabeditor-stable) is also available.
 * You can report bugs or suggest features on our [issue tracker](https://github.com/powertab/powertabeditor/issues).
 * Developer? Check out the [README](https://github.com/powertab/powertabeditor/blob/master/README.md) for instructions on compiling the code.
 
