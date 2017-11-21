@@ -8,7 +8,7 @@
 * You can report bugs or suggest features on our [issue tracker](https://github.com/powertab/powertabeditor/issues).
 * Developer? Check out the [README](https://github.com/powertab/powertabeditor/blob/master/README.md) for instructions on compiling the code.
 
-#####New Features
+##### New Features
 
 New features implemented into the program so far include:
 * Cross platform - Windows, Mac, and Linux
@@ -25,10 +25,10 @@ New features implemented into the program so far include:
 * Configurable default instrument type/string arrangement when opening new files.
 * New file format (.pt2) which is a JSON file that is compressed with gzip (much easier for other applications to import)
 
-#####Changes in Behaviour
+##### Changes in Behaviour
 * When importing v1.7 files, the bass score is merged into the guitar score (there is only a single score).
 
-#####To Do
+##### To Do
 * Handle musical directions when merging in the bass score
 * Show/Hide various combinations of players/staves (e.g. show only the bass, or view only the rhythm guitars)
 * Show/Hide the tab staff or the standard notation staff
