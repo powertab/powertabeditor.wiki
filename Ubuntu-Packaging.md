@@ -1,0 +1,12 @@
+- Follow the setup instructions from https://packaging.ubuntu.com/html/getting-set-up.html, such as setting up the GPG and SSH keys
+- Check out the packaging code: `bzr branch lp:~cameronwhite91/+junk/powertabeditor-stable-packaging`
+- Download the release tarball, e.g. `powertabeditor-2.0.0-alpha11.tar.gz`
+- `cp powertabeditor-2.0.0-alpha11.tar.gz powertabeditor_2.0.0-alpha11.orig.tar.gz` which will be required by `debuild` later on
+- Extract the source code, e.g. `tar xf powertabeditor-2.0.0-alpha11.tar.gz`
+- Copy the packaging code to the `debian` folder inside the source code.
+- Update the `debian/control` file for any changes to the dependencies
+- Update the `debian/changelog` file for the new version and Ubuntu distro name. You can run `dch -i` for this.`
+- Follow https://packaging.ubuntu.com/html/patches-to-packages.html if any patches are necessary.
+- Run `debuild -us -uc` to test building the package on your local machine.
+- Run `debuild -S -sa` (use `-sd` if the `.orig.tar.gz` has already been uploaded) to generate a signed package, and run `pbuilder-dist focal build powertabeditor_2.0.0-alpha11-0ppa1~focal1.dsc` to test.
+- Upload: `dput ppa:powertab-developers/powertabeditor-stable powertabeditor_2.0.0-alpha11-0ppa1~focal1_source.dsc`
