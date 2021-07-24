@@ -1,0 +1,6 @@
+- Ensure all bugs targeted for the [next release](https://github.com/powertab/powertabeditor/milestones) have been fixed. Close the release's milestone and create a new one for the next round of development.
+- Update the version numbers and `CHANGELOG.md` for the next release ([example](https://github.com/powertab/powertabeditor/commit/a24fd344605b77a203192d72bdd1957c16496676)).
+- After committing, create the tag (e.g. `git tag -s 2.0.0-alpha15`) and then push (`git push --tags`)
+- Create a [release](https://github.com/powertab/powertabeditor/releases), the contents of which can be filled in from the changelog.
+  - The Windows and Mac installers will be [automatically built](https://github.com/powertab/powertabeditor/actions) after the tag is pushed.
+  - The Ubuntu PPA must be [manually updated](https://github.com/powertab/powertabeditor/wiki/Ubuntu-Packaging).
