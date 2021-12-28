@@ -5,3 +5,4 @@
   - The Windows and Mac installers will be [automatically built](https://github.com/powertab/powertabeditor/actions) after the tag is pushed.
   - The Ubuntu PPA must be [manually updated](https://github.com/powertab/powertabeditor/wiki/Ubuntu-Packaging).
   - Update the [Snap package](https://snapcraft.io/powertabeditor) by running the [automated build](https://github.com/powertab/powertabeditor/actions/workflows/snap.yml). The default behaviour is to upload to the `latest/beta` channel - after testing, this can be moved to the `latest/stable` channel via the snapcraft.io web interface.
+  - Update the [Flatpak package](https://github.com/flathub/com.github.powertab.powertabeditor)
