@@ -4,6 +4,4 @@
 - Create a [release](https://github.com/powertab/powertabeditor/releases), the contents of which can be filled in from the changelog.
   - The Windows and Mac installers will be [automatically built](https://github.com/powertab/powertabeditor/actions) after the tag is pushed.
   - The Ubuntu PPA must be [manually updated](https://github.com/powertab/powertabeditor/wiki/Ubuntu-Packaging).
-  - Update the [Snap package](https://snapcraft.io/powertabeditor)
-    - In `installer/snap`, run `snapcraft --debug --enable-experimental-extensions`
-    - `snapcraft upload --release=beta powertabeditor_2.0.0-alpha15_amd64.snap`
+  - Update the [Snap package](https://snapcraft.io/powertabeditor) by running the [automated build](https://github.com/powertab/powertabeditor/actions/workflows/snap.yml). The default behaviour is to upload to the `latest/beta` channel - after testing, this can be moved to the `latest/stable` channel via the snapcraft.io web interface.
