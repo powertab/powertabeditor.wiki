@@ -1,5 +1,5 @@
 - Ensure all bugs targeted for the [next release](https://github.com/powertab/powertabeditor/milestones) have been fixed. Close the release's milestone and create a new one for the next round of development.
-- Update the version numbers and `CHANGELOG.md` for the next release ([example](https://github.com/powertab/powertabeditor/commit/27894b1c7a8436a7d7fcd6d47f14c399480a6d89)).
+- Update the version numbers, `CHANGELOG.md`, and `xdg/powertabeditor.metainfo.xml` for the next release ([example](https://github.com/powertab/powertabeditor/commit/27894b1c7a8436a7d7fcd6d47f14c399480a6d89)).
 - After committing, create the tag (e.g. `git tag -s 2.0.0-alpha15`) and then push (`git push --tags`)
 - Create a [release](https://github.com/powertab/powertabeditor/releases), the contents of which can be filled in from the changelog.
   - The Windows and Mac installers will be [automatically built](https://github.com/powertab/powertabeditor/actions) after the tag is pushed.
