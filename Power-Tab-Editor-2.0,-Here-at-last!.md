@@ -30,5 +30,4 @@ New features implemented into the program so far include:
 * Rhythm Slashes
 * Fade In/Out
 * Font settings
-* Chord Diagrams
 * [All bugs and feature requests](https://github.com/powertab/powertabeditor/issues)
