@@ -6,3 +6,4 @@
   - The Ubuntu PPA must be [manually updated](https://github.com/powertab/powertabeditor/wiki/Ubuntu-Packaging).
   - Update the [Snap package](https://snapcraft.io/powertabeditor) by running the [automated build](https://github.com/powertab/powertabeditor/actions/workflows/snap.yml). The default behaviour is to upload to the `latest/beta` channel - after testing, this can be moved to the `latest/stable` channel via the snapcraft.io web interface.
   - Update the [Flatpak package](https://github.com/flathub/com.github.powertab.powertabeditor)
+- Update the website ([example](https://github.com/powertab/powertab.github.io/commit/3cb367d5015bbb2c6d05c2c54daa8ee002337987))
