@@ -1,5 +1,5 @@
 - Ensure all bugs targeted for the [next release](https://github.com/powertab/powertabeditor/milestones) have been fixed. Close the release's milestone and create a new one for the next round of development.
-- Update the version numbers, `CHANGELOG.md`, and `xdg/powertabeditor.metainfo.xml` for the next release ([example](https://github.com/powertab/powertabeditor/commit/1f2771b2fa4ac75626d02d74d87bb40f05f26327)).
+- Update the version numbers, `CHANGELOG.md`, and `xdg/powertabeditor.metainfo.xml` for the next release ([example](https://github.com/powertab/powertabeditor/commit/59302ebc087d9e851178bad78dd536570f553732)).
   - Run `appstream-util validate powertabeditor.metainfo.xml` to check for any issues
   - Note that nested lists are not supported in `powertabeditor.metainfo.xml`
 - After committing, create the tag (e.g. `git tag -s 2.0.0-alpha15`) and then push (`git push --tags`)
